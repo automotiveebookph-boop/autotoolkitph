@@ -1,0 +1,1425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nihon Shario Trader Corporation | Website Proposal</title>
+<meta name="description" content="Website development proposal by AutoToolKitPH: Premium Corporate Website & Vehicle Marketplace for Nihon Shario Trader Corporation, Cebu.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/nihon-shario-proposal/logo.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nihon Shario Trader Corporation | Website Proposal">
+<meta property="og:description" content="Website development proposal by AutoToolKitPH: Premium Corporate Website & Vehicle Marketplace for Nihon Shario Trader Corporation, Cebu.">
+<meta property="og:url" content="https://autotoolkitph-cyai.vercel.app/nihon-shario-proposal">
+<meta property="og:image" content="https://autotoolkitph-cyai.vercel.app/nihon-shario-proposal/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&text=%E6%97%A5%E6%9C%AC%E8%BB%8A%E4%B8%A1&display=swap">
+<style>
+html,body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+/* Layout: a bound proposal document. Dark gold-on-black cover and mockup "showroom" bands, white reading sections between them, one 1120px column. Single deliberate light/black brand look (client palette), colors all explicit. */
+:root{
+  --ink:#111111; --ink-2:#1a1a19; --ink-3:#26251f;
+  --gold:#D4AF37; --gold-deep:#8a6d14; --gold-soft:#f3e7bf;
+  --emerald:#087443; --emerald-soft:#e3f1ea;
+  --paper:#FFFFFF; --mist:#F5F5F5; --line:#e5e2d8; --muted:#5b5850; --on-ink:#ece9df; --on-ink-muted:#a9a596;
+  --wa:#25D366; --ms:#0866FF; --amber:#b7791f; --red:#a83a2c;
+  --f-display:"Cinzel","Trajan Pro",Georgia,serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --f-jp:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;
+  --gutter-l:max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(16px, env(safe-area-inset-right, 0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+h1,h2,h3,h4{margin:0;line-height:1.15;text-wrap:balance}
+p{margin:0}
+.ph{display:inline-block;border:1px dashed var(--gold);background:rgba(212,175,55,.12);color:inherit;padding:0 .4em;border-radius:3px;font-family:var(--f-mono);font-size:.86em;white-space:nowrap}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.band-dark .eyebrow{color:var(--gold)}
+
+/* ---------- Cover ---------- */
+.cover{background:var(--ink);color:var(--on-ink);position:relative;overflow:hidden}
+.cover-photo{position:absolute;inset:0;background:url("/nihon-shario-proposal/fleet.jpg") center 60%/cover no-repeat;opacity:.55}
+.cover-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 18%,rgba(17,17,17,.82) 48%,rgba(17,17,17,.35) 100%),linear-gradient(0deg,var(--ink) 0%,rgba(17,17,17,0) 45%)}
+.cover-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:center;padding-block:72px 56px}
+.cover-tag{display:flex;gap:12px;align-items:center;font-family:var(--f-mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.cover-tag::before{content:"";width:36px;height:1px;background:var(--gold)}
+.cover h1{font-family:var(--f-display);font-weight:600;font-size:clamp(34px,5.4vw,64px);letter-spacing:.02em;margin-top:22px;color:#fff}
+.cover .sub{font-size:clamp(18px,2vw,22px);color:var(--gold-soft);margin-top:14px;font-weight:500}
+.cover .client{margin-top:28px;font-size:15px;color:var(--on-ink-muted);max-width:52ch}
+.cover-logo{justify-self:center;width:min(100%,360px);filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.cover-meta{position:relative;border-top:1px solid rgba(212,175,55,.35);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:22px 34px;font-size:13px}
+.cover-meta dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
+.cover-meta dd{margin:4px 0 0;color:#fff}
+.seal{position:absolute;right:var(--gutter-r);top:28px;writing-mode:vertical-rl;font-family:var(--f-jp);font-size:20px;letter-spacing:.3em;color:var(--gold);border:1px solid rgba(212,175,55,.5);padding:12px 6px;opacity:.85}
+
+/* ---------- TOC ---------- */
+.toc{background:var(--mist);border-bottom:1px solid var(--line)}
+.toc .wrap{padding-block:28px}
+.toc ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 24px;counter-reset:t}
+.toc li{counter-increment:t;font-size:14px}
+.toc a{text-decoration:none;display:flex;gap:10px;padding:4px 0;border-bottom:1px solid transparent}
+.toc a::before{content:counter(t,decimal-leading-zero);font-family:var(--f-mono);font-size:12px;color:var(--gold-deep);padding-top:2px}
+.toc a:hover{border-bottom-color:var(--gold)}
+
+/* ---------- Sections ---------- */
+section.sec{padding-block:80px;border-bottom:1px solid var(--line)}
+section.sec.band-dark{background:var(--ink);color:var(--on-ink);border-bottom-color:#000}
+.sec-head{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;margin-bottom:40px}
+.sec-num{font-family:var(--f-display);font-size:44px;line-height:1;color:var(--gold);font-weight:600}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;letter-spacing:-.01em;margin-top:8px}
+.sec-head .lede{margin-top:14px;max-width:64ch;color:var(--muted);font-size:17px}
+.band-dark .sec-head .lede{color:var(--on-ink-muted)}
+.body-indent{margin-left:144px}
+.prose p+p{margin-top:14px}
+.prose{max-width:66ch}
+
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tile{border:1px solid var(--line);border-radius:6px;padding:22px;background:var(--paper)}
+.tile h3{font-size:18px;font-weight:700}
+.tile p{margin-top:8px;color:var(--muted);font-size:15px}
+.band-dark .tile{background:var(--ink-2);border-color:#2f2d26}
+.band-dark .tile p{color:var(--on-ink-muted)}
+.tile .k{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:10px;display:block}
+.band-dark .tile .k{color:var(--gold)}
+.ico{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--gold);margin-bottom:14px}
+.ico svg{width:20px;height:20px}
+.band-dark .ico{background:var(--gold);color:var(--ink)}
+
+/* Profile */
+.profile{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px}
+.card-profile{background:var(--ink);color:var(--on-ink);border-radius:8px;padding:28px;display:grid;gap:16px;align-content:start}
+.card-profile img{width:120px}
+.card-profile dl{margin:0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px 14px;font-size:14px}
+.card-profile dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--on-ink-muted);padding-top:3px}
+.card-profile dd{margin:0;color:#fff;overflow-wrap:anywhere}
+.compare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.compare>div{padding:22px}
+.compare h4{font-size:13px;font-family:var(--f-mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.compare .now{background:var(--mist)}
+.compare .now h4{color:var(--muted)}
+.compare .next{background:var(--emerald-soft)}
+.compare .next h4{color:var(--emerald)}
+.compare ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:14.5px}
+.compare li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px}
+.compare .now li::before{content:"–";color:var(--muted)}
+.compare .next li::before{content:"✓";color:var(--emerald);font-weight:700}
+
+/* Objectives */
+.objectives{counter-reset:o;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.objectives div{counter-increment:o;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 20px 24px}
+.objectives div::before{content:counter(o,decimal-leading-zero);display:block;font-family:var(--f-display);color:var(--gold-deep);font-size:22px;margin-bottom:10px}
+.objectives h3{font-size:16px;font-weight:700}
+.objectives p{font-size:14px;color:var(--muted);margin-top:6px}
+
+/* Design direction */
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.sw{border-radius:6px;overflow:hidden;border:1px solid #2f2d26}
+.sw i{display:block;height:84px}
+.sw div{padding:10px 12px;background:var(--ink-2);font-size:13px}
+.sw b{display:block;color:#fff;font-weight:600}
+.sw span{font-family:var(--f-mono);font-size:12px;color:var(--on-ink-muted)}
+.typespec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.typespec .tile{padding:20px}
+.principles{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid rgba(212,175,55,.45);color:var(--gold-soft);border-radius:999px;padding:6px 14px;font-size:13px}
+
+/* Mock scaler */
+.mock{position:relative;overflow-x:auto;border-radius:10px}
+.mock.fit{overflow:hidden}
+.mock.fit>.canvas{position:absolute;top:0;left:0;transform-origin:0 0}
+.canvas{width:var(--w)}
+.mock-caption{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--muted)}
+.band-dark .mock-caption{color:var(--on-ink-muted)}
+.mock-caption b{font-family:var(--f-mono);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:11px;color:var(--gold-deep)}
+.band-dark .mock-caption b{color:var(--gold)}
+
+/* Browser frame */
+.browser{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.08);font-family:var(--f-body);color:var(--ink)}
+.bbar{height:38px;background:#e9e7e1;display:flex;align-items:center;gap:8px;padding:0 14px}
+.bbar i{width:11px;height:11px;border-radius:50%;background:#cfccc3}
+.bbar i:nth-child(1){background:#e0695b}.bbar i:nth-child(2){background:#e3b34c}.bbar i:nth-child(3){background:#5fb46a}
+.bbar .url{margin-left:18px;flex:1;max-width:460px;background:#fff;border-radius:6px;height:24px;display:flex;align-items:center;padding:0 12px;font-size:12px;color:#777;font-family:var(--f-mono)}
+
+/* Site UI (inside mockups) */
+.s-nav{display:flex;align-items:center;justify-content:space-between;padding:14px 40px;background:var(--ink);color:#fff}
+.s-brand{display:flex;align-items:center;gap:12px}
+.s-brand img{width:46px}
+.s-brand b{font-family:var(--f-display);font-size:15px;letter-spacing:.04em;display:block;line-height:1.1}
+.s-brand small{font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.s-links{display:flex;gap:28px;font-size:14px;color:#d9d6cc}
+.s-links .on{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:4px;padding:11px 18px;font-weight:600;font-size:14px;white-space:nowrap}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-wa{background:var(--wa);color:#08311a}
+.btn-ms{background:var(--ms);color:#fff}
+.btn-line{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btn svg{width:16px;height:16px}
+.s-hero{position:relative;height:440px;background:url("/nihon-shario-proposal/fleet.jpg") center 70%/cover;color:#fff}
+.s-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.72) 42%,rgba(10,10,10,.05) 80%)}
+.s-hero .in{position:relative;padding:78px 40px;max-width:640px}
+.s-hero .kick{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.s-hero h1{font-size:46px;font-weight:800;letter-spacing:-.015em;margin-top:14px;line-height:1.05}
+.s-hero p{font-size:18px;color:#e6e2d4;margin-top:16px}
+.s-hero .cta{display:flex;gap:12px;margin-top:28px}
+.s-trust{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink-2);color:#ddd;font-size:13px}
+.s-trust div{padding:16px 40px;border-right:1px solid #2f2d26;display:flex;gap:10px;align-items:center}
+.s-trust svg{width:18px;height:18px;color:var(--gold);flex:none}
+.s-sec{padding:40px 40px 44px}
+.s-sec-h{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px}
+.s-sec-h h2{font-size:26px;font-weight:800}
+.s-sec-h small{font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;color:var(--gold-deep);text-transform:uppercase;display:block;margin-bottom:6px}
+.s-sec-h a{font-size:13px;font-weight:600;color:var(--emerald);text-decoration:none}
+.s-cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.s-cat{position:relative;height:150px;border-radius:6px;overflow:hidden;background:#000}
+.s-cat img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.s-cat span{position:absolute;left:14px;bottom:12px;color:#fff;font-weight:700;font-size:16px}
+.s-cat span small{display:block;font-weight:400;font-size:11px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.s-grid.three{grid-template-columns:repeat(3,1fr)}
+.u-card{border:1px solid #e6e3da;border-radius:6px;overflow:hidden;background:#fff}
+.u-img{position:relative;height:150px;background:#ddd}
+.u-img img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.sample{position:absolute;top:8px;left:8px;background:rgba(17,17,17,.85);color:var(--gold);font-family:var(--f-mono);font-size:9.5px;letter-spacing:.14em;padding:3px 7px;border-radius:2px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-av{background:var(--emerald-soft);color:var(--emerald)}
+.p-re{background:#fbf0d9;color:var(--amber)}
+.p-so{background:#f5e3e0;color:var(--red)}
+.u-img .pill{position:absolute;top:8px;right:8px}
+.u-body{padding:12px 14px 14px}
+.u-body .cat{font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;color:var(--gold-deep);text-transform:uppercase}
+.u-body h4{font-size:15px;font-weight:700;margin-top:4px}
+.u-meta{display:flex;gap:10px;font-size:12px;color:#6c6960;margin-top:6px}
+.u-meta span+span::before{content:"·";margin-right:10px}
+.u-price{font-weight:700;font-size:14px;margin-top:10px;color:var(--ink)}
+.u-actions{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:6px;margin-top:12px}
+.u-actions .btn{justify-content:center;padding:8px 4px;font-size:11.5px;gap:5px}
+.u-actions .btn svg{width:14px;height:14px}
+.btn-outline{border:1px solid var(--ink);color:var(--ink)}
+.s-why{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--ink);color:#ddd}
+.s-why div{padding:26px 28px;border-right:1px solid #2f2d26}
+.s-why b{display:block;color:#fff;font-size:15px;margin-bottom:6px}
+.s-why small{font-size:12.5px;color:#a9a596;line-height:1.5;display:block}
+.s-why i{display:block;width:28px;height:2px;background:var(--gold);margin-bottom:14px}
+
+/* Inventory page */
+.inv{display:grid;grid-template-columns:250px 1fr;gap:28px;padding:30px 40px 40px;background:#fafaf8}
+.filters{background:#fff;border:1px solid #e6e3da;border-radius:6px;padding:18px;font-size:13px;align-self:start}
+.filters h5{font-size:11px;font-family:var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:#6c6960;margin:16px 0 8px}
+.filters h5:first-child{margin-top:0}
+.f-search{border:1px solid #d9d6cc;border-radius:4px;padding:9px 10px;color:#999;display:flex;gap:8px;align-items:center}
+.f-search svg{width:14px;height:14px}
+.f-opt{display:flex;align-items:center;gap:8px;padding:4px 0;color:#333}
+.f-opt i{width:14px;height:14px;border:1.5px solid #bbb;border-radius:3px;flex:none}
+.f-opt.on i{background:var(--emerald);border-color:var(--emerald)}
+.f-opt em{margin-left:auto;font-style:normal;color:#999;font-size:12px}
+.range{height:4px;background:#e6e3da;border-radius:2px;position:relative;margin:14px 4px 8px}
+.range::before{content:"";position:absolute;left:12%;right:30%;top:0;bottom:0;background:var(--gold)}
+.range::after{content:"";position:absolute;left:calc(12% - 6px);top:-5px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--gold);box-shadow:calc(var(--rw,170px)*.58) 0 0 -2px #fff,calc(var(--rw,170px)*.58) 0 0 0 var(--gold)}
+.inv-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.inv-top h2{font-size:24px;font-weight:800}
+.inv-top p{font-size:13px;color:#6c6960}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
+.tabs span{font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px solid #d9d6cc;background:#fff}
+.tabs span.on{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+
+/* Unit details */
+.ud{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;padding:26px 40px 40px}
+.crumb{font-size:12px;color:#888;padding:16px 40px 0}
+.gal-main{height:360px;border-radius:6px;overflow:hidden;position:relative;background:#ddd}
+.gal-main img{width:100%;height:100%;object-fit:cover}
+.gal-main .count{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.7);color:#fff;font-size:12px;padding:4px 10px;border-radius:3px}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px}
+.thumbs div{height:62px;border-radius:4px;overflow:hidden;background:#ddd;outline-offset:2px}
+.thumbs div.on{outline:2px solid var(--gold)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.ud-panel h1{font-size:28px;font-weight:800;margin-top:8px}
+.ud-panel .bm{font-size:14px;color:#6c6960;margin-top:4px}
+.ud-price{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #e6e3da;border-bottom:1px solid #e6e3da;padding:14px 0;margin-top:16px}
+.ud-price b{font-size:22px}
+.ud-price small{display:block;font-size:11px;color:#888;font-family:var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
+.specs{display:grid;grid-template-columns:1fr 1fr;margin-top:16px;border:1px solid #e6e3da;border-radius:6px;overflow:hidden;font-size:13px}
+.specs div{padding:10px 12px;border-bottom:1px solid #eeebe3}
+.specs div:nth-child(odd){border-right:1px solid #eeebe3}
+.specs small{display:block;font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;color:#888;text-transform:uppercase}
+.specs b{font-weight:600}
+.ud-cta{display:grid;gap:8px;margin-top:16px}
+.ud-cta .btn{justify-content:center;padding:13px}
+.wa-preview{margin-top:10px;font-size:12px;color:#6c6960;background:#f3f8f4;border:1px dashed #9fd2b2;border-radius:4px;padding:8px 10px}
+
+/* Admin */
+.adm{display:grid;grid-template-columns:220px 1fr;min-height:560px;background:#f6f5f1}
+.adm-side{background:var(--ink);color:#cfccc3;padding:20px 14px;font-size:13.5px}
+.adm-side .s-brand{padding:0 6px 20px;border-bottom:1px solid #2f2d26;margin-bottom:14px}
+.adm-side a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:4px;text-decoration:none}
+.adm-side a svg{width:16px;height:16px}
+.adm-side a.on{background:rgba(212,175,55,.15);color:var(--gold)}
+.adm-side a em{margin-left:auto;font-style:normal;background:var(--gold);color:var(--ink);font-size:11px;font-weight:700;border-radius:999px;padding:0 7px}
+.adm-main{padding:24px 28px}
+.adm-top{display:flex;justify-content:space-between;align-items:center}
+.adm-top h2{font-size:22px;font-weight:800}
+.adm-top p{font-size:12.5px;color:#6c6960}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat{background:#fff;border:1px solid #e6e3da;border-radius:6px;padding:14px 16px}
+.stat small{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:#888;text-transform:uppercase}
+.stat b{display:block;font-size:26px;font-weight:800;margin-top:4px;font-variant-numeric:tabular-nums}
+.stat i{display:block;height:3px;border-radius:2px;margin-top:8px}
+.adm-cols{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;margin-top:14px}
+.panel{background:#fff;border:1px solid #e6e3da;border-radius:6px;overflow:hidden}
+.panel h3{font-size:14px;font-weight:700;padding:12px 16px;border-bottom:1px solid #eeebe3;display:flex;justify-content:space-between;align-items:center}
+.panel h3 span{font-size:12px;font-weight:500;color:var(--emerald)}
+table.lst{width:100%;border-collapse:collapse;font-size:12.5px}
+.lst td,.lst th{padding:9px 14px;text-align:left;border-bottom:1px solid #f0ede6}
+.lst th{font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#888;font-weight:500}
+.lst .th{display:flex;align-items:center;gap:10px}
+.lst .th img{width:44px;height:30px;object-fit:cover;border-radius:3px}
+.lst .act{color:#888;font-size:12px;white-space:nowrap}
+.lst td:nth-child(3){white-space:nowrap}
+.inq{padding:10px 16px;border-bottom:1px solid #f0ede6;font-size:12.5px}
+.inq b{display:block}
+.inq span{color:#6c6960}
+.inq small{float:right;color:#999;font-size:11px}
+
+/* Phones */
+.phones{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.phone{width:280px;max-width:100%;flex:none;background:#0a0a0a;border-radius:40px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px #333}
+.screen{border-radius:31px;overflow:hidden;background:#fff;height:560px;position:relative;font-family:var(--f-body);color:var(--ink)}
+.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:90px;height:24px;background:#0a0a0a;border-radius:14px;z-index:5}
+.m-status{height:40px;background:var(--ink)}
+.m-nav{background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:6px 14px 10px}
+.m-nav .s-brand img{width:32px}
+.m-nav .s-brand b{font-size:11px}
+.m-nav .s-brand small{font-size:8px}
+.burger{width:20px;height:12px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);position:relative}
+.burger::after{content:"";position:absolute;left:0;right:0;top:3px;border-top:2px solid var(--gold)}
+.m-hero{position:relative;height:230px;background:url("/nihon-shario-proposal/fleet.jpg") 62% 70%/cover;color:#fff}
+.m-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,10,.95) 10%,rgba(10,10,10,.25) 100%)}
+.m-hero .in{position:absolute;left:16px;right:16px;bottom:16px}
+.m-hero h1{font-size:21px;font-weight:800;line-height:1.1}
+.m-hero p{font-size:11.5px;color:#ddd;margin-top:6px}
+.m-hero .btn{margin-top:10px;font-size:11.5px;padding:8px 12px}
+.m-pad{padding:14px}
+.m-pad h3{font-size:14px;font-weight:800;margin-bottom:10px}
+.m-cats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.m-cats div{position:relative;height:70px;border-radius:5px;overflow:hidden;background:#000}
+.m-cats img{width:100%;height:100%;object-fit:cover;opacity:.7}
+.m-cats span{position:absolute;left:8px;bottom:6px;color:#fff;font-size:11px;font-weight:700}
+.fab{position:absolute;right:14px;bottom:16px;width:48px;height:48px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.3);color:#fff}
+.fab svg{width:26px;height:26px}
+.fab.ms{background:var(--ms);bottom:72px}
+.m-search{display:flex;gap:6px;align-items:center;border:1px solid #d9d6cc;border-radius:6px;padding:8px 10px;font-size:11.5px;color:#999}
+.m-search svg{width:13px;height:13px}
+.m-tabs{display:flex;gap:5px;margin:10px 0;overflow:hidden}
+.m-tabs span{font-size:10.5px;padding:5px 10px;border:1px solid #d9d6cc;border-radius:999px;white-space:nowrap}
+.m-tabs span.on{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+.m-item{display:grid;grid-template-columns:96px 1fr;gap:10px;border:1px solid #e6e3da;border-radius:6px;overflow:hidden;margin-bottom:8px}
+.m-item img{width:96px;height:100%;min-height:92px;object-fit:cover}
+.m-item div{padding:8px 8px 8px 0;font-size:11px}
+.m-item b{display:block;font-size:12.5px;margin:3px 0 2px}
+.m-item .pill{font-size:9.5px;padding:2px 7px}
+.m-item .mini{display:flex;gap:5px;margin-top:6px}
+.m-item .mini span{flex:1;text-align:center;padding:5px 0;border-radius:3px;font-weight:600;font-size:10px;display:grid;place-items:center}
+.m-item .mini svg{width:13px;height:13px}
+.wa-head{background:#075e54;color:#fff;padding:44px 14px 10px;display:flex;align-items:center;gap:10px}
+.ms-head{background:#fff;color:#111;border-bottom:1px solid #e5e5e5;padding:44px 14px 10px;display:flex;align-items:center;gap:10px}
+.ms-head b{font-size:13px;display:block}
+.ms-head small{font-size:10.5px;color:#65676b}
+.ms-body{background:#fff;height:calc(100% - 88px - 54px);padding:14px 10px;display:flex;flex-direction:column;gap:8px}
+.bub.ms-out{align-self:flex-end;background:var(--ms);color:#fff;border-radius:16px}
+.bub.ms-out small{color:#cfe0ff}
+.bub.ms-in{align-self:flex-start;background:#f0f0f0;border-radius:16px}
+.bub.ms-in small{text-align:left;color:#65676b}
+.bub.ms-out .unitref{background:rgba(255,255,255,.18)}
+.wa-head .av,.ms-head .av{width:34px;height:34px;border-radius:50%;background:#000 url("/nihon-shario-proposal/logo.png") center/80% no-repeat}
+.wa-head b{font-size:13px;display:block}
+.wa-head small{font-size:10.5px;color:#cfe7e3}
+.wa-body{background:#ece5dd;height:calc(100% - 88px - 54px);padding:14px 10px;display:flex;flex-direction:column;gap:8px}
+.bub{max-width:84%;padding:8px 10px;border-radius:8px;font-size:12px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bub.out{align-self:flex-end;background:#dcf8c6}
+.bub.in{align-self:flex-start;background:#fff}
+.bub small{display:block;text-align:right;color:#7b8a7f;font-size:9.5px;margin-top:3px}
+.bub .unitref{display:grid;grid-template-columns:44px 1fr;gap:8px;background:rgba(0,0,0,.05);border-radius:5px;padding:5px;margin-bottom:6px;font-size:10.5px}
+.bub .unitref img{width:44px;height:34px;object-fit:cover;border-radius:3px}
+.wa-input{position:absolute;left:0;right:0;bottom:0;height:54px;background:#f0f0f0;display:flex;align-items:center;gap:8px;padding:0 10px}
+.wa-input div{flex:1;background:#fff;border-radius:20px;height:34px}
+.wa-input i{width:34px;height:34px;border-radius:50%;background:#128c7e}
+.phone-cap{text-align:center;margin-top:14px;font-size:13px;color:var(--on-ink-muted)}
+.phone-cap b{display:block;color:#fff;font-size:15px;margin-bottom:2px}
+
+/* Pages list */
+.pagecards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pagecard{border:1px solid var(--line);border-radius:8px;padding:24px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px}
+.pagecard .letter{font-family:var(--f-display);font-size:34px;color:var(--gold-deep);line-height:1}
+.pagecard h3{font-size:19px;font-weight:700}
+.pagecard p{color:var(--muted);font-size:14.5px;margin-top:6px}
+.pagecard ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.pagecard li{font-size:12.5px;background:var(--mist);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.feature-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:56px}
+.feature-row h3{font-size:24px;font-weight:700}
+.feature-row .prose{margin-top:12px;color:var(--muted)}
+.ticks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.ticks li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;font-size:15px}
+.ticks li::before{content:"";width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--emerald) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
+.band-dark .ticks li{color:var(--on-ink)}
+.value{border-left:3px solid var(--gold);padding:4px 0 4px 16px;margin-top:20px;font-size:15px}
+.value b{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);display:block;margin-bottom:2px}
+.band-dark .value b{color:var(--gold)}
+
+/* Before/after */
+.ba{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);gap:16px;align-items:stretch;margin-top:36px}
+.ba .arrow{display:grid;place-items:center;color:var(--gold)}
+.ba .arrow svg{width:28px;height:28px}
+.steps{list-style:none;margin:12px 0 0;padding:0;counter-reset:s;display:grid;gap:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;font-size:14.5px}
+.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--mist);border:1px solid var(--line)}
+.band-dark .steps li::before{background:var(--ink-3);border-color:#3a382f;color:var(--gold)}
+
+/* WhatsApp flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:8px;position:relative}
+.flow div{padding:20px 22px 22px;border:1px solid #2f2d26;background:var(--ink-2);position:relative}
+.flow div+div{border-left:none}
+.flow div::after{content:"";position:absolute;right:-9px;top:50%;width:16px;height:16px;background:var(--ink-2);border-top:1px solid #2f2d26;border-right:1px solid #2f2d26;transform:translateY(-50%) rotate(45deg);z-index:1}
+.flow div:last-child::after{display:none}
+.flow small{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.flow b{display:block;color:#fff;margin-top:8px;font-size:16px}
+.flow p{color:var(--on-ink-muted);font-size:13.5px;margin-top:6px}
+.code{font-family:var(--f-mono);font-size:13px;background:var(--ink-3);color:var(--gold-soft);border:1px solid #3a382f;border-radius:6px;padding:14px 16px;line-height:1.55}
+
+/* Devices */
+.devices{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.device{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:14px;font-weight:500;background:var(--paper)}
+.device svg{width:18px;height:18px;color:var(--gold-deep)}
+
+/* Deliverables */
+.deliv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.deliv div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:16px 16px 16px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+.deliv svg{width:20px;height:20px;color:var(--emerald);margin-top:2px}
+.scope-note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:32px}
+
+/* Timeline */
+.gantt{border:1px solid var(--line);border-radius:8px;overflow-x:auto}
+.gantt-in{min-width:760px}
+.g-row{display:grid;grid-template-columns:260px repeat(8,minmax(0,1fr));border-bottom:1px solid var(--line);align-items:center}
+.g-row:last-child{border-bottom:none}
+.g-head{background:var(--mist);font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.g-head div{padding:10px 0;text-align:center;border-left:1px solid var(--line)}
+.g-head div:first-child{text-align:left;padding-left:18px;border-left:none}
+.g-label{padding:14px 18px}
+.g-label b{display:block;font-size:15px}
+.g-label span{font-size:12.5px;color:var(--muted)}
+.g-bar{height:26px;border-radius:4px;margin:0 4px;display:flex;align-items:center;padding:0 10px;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden}
+.g-row .cell{height:100%;border-left:1px dashed var(--line)}
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:24px}
+.phases .tile{padding:18px}
+.phases h3{font-size:15px}
+.phases p{font-size:13.5px}
+
+/* Investment */
+.price-table{width:100%;border-collapse:collapse;font-size:15px}
+.price-table th,.price-table td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.price-table thead th{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--mist)}
+.price-table td:last-child,.price-table th:last-child{text-align:right;white-space:nowrap}
+.price-table .core td{background:#fbf8ee}
+.price-table .core b{font-size:17px}
+.price-table small{display:block;color:var(--muted);font-size:13px;margin-top:4px;line-height:1.5}
+.price-table .grp td{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);padding-top:26px;background:var(--paper)}
+.price-table .total td{font-weight:800;font-size:17px;border-bottom:2px solid var(--ink);border-top:2px solid var(--ink)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.notice{margin-top:16px;font-size:13.5px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
+.notice svg{width:18px;height:18px;flex:none;color:var(--gold-deep);margin-top:2px}
+
+/* Options */
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.opt{border:1px solid var(--line);border-radius:10px;padding:30px;display:flex;flex-direction:column;background:var(--paper)}
+.opt.rec{background:var(--ink);color:var(--on-ink);border:2px solid var(--gold);box-shadow:0 24px 50px rgba(17,17,17,.18)}
+.opt-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.opt-label{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.opt.rec .opt-label{color:var(--gold)}
+.badge{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 12px;border:1px solid var(--line);color:var(--muted)}
+.opt.rec .badge{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:500}
+.opt h3{font-size:22px;font-weight:700;margin-top:14px}
+.opt.rec h3{color:#fff}
+.opt-price{font-family:var(--f-display);font-weight:600;font-size:48px;line-height:1;margin-top:18px;font-variant-numeric:tabular-nums}
+.opt.rec .opt-price{color:var(--gold)}
+.opt-meta{font-size:14px;color:var(--muted);margin-top:8px}
+.opt.rec .opt-meta{color:var(--on-ink-muted)}
+.opt-sub{font-size:14px;font-weight:700;margin-top:22px}
+.opt.rec .opt-sub{color:var(--gold-soft)}
+.opt .ticks{margin-top:10px;gap:8px}
+.opt .ticks li{font-size:14.5px}
+.opt.rec .ticks li{color:var(--on-ink)}
+.opt-note{margin-top:auto;padding-top:20px}
+.opt-note p{border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--muted)}
+.opt.rec .opt-note p{border-top-color:#3a382f;color:var(--on-ink-muted)}
+.price-table.cmp td,.price-table.cmp th{text-align:center}
+.price-table.cmp td:first-child,.price-table.cmp th:first-child{text-align:left}
+.price-table.cmp td:last-child,.price-table.cmp th:last-child{text-align:center}
+.price-table.cmp th.rec-col,.price-table.cmp td.rec-col{background:#fbf8ee}
+.price-table.cmp .yes{color:var(--emerald);font-weight:700}
+.price-table.cmp .no{color:#b5b1a6}
+.price-table.cmp .key td{font-weight:800;font-size:17px;font-variant-numeric:tabular-nums}
+.opt2{display:inline-block;margin-left:8px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);border:1px solid var(--gold);border-radius:3px;padding:0 6px;vertical-align:2px;white-space:nowrap}
+.band-dark .opt2{color:var(--gold)}
+.g6 .g-row{grid-template-columns:260px repeat(6,minmax(0,1fr))}
+.tl-table td,.tl-table th{text-align:left!important}
+.choice{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:14px}
+.choice span{display:flex;align-items:center;gap:8px}
+.choice i{width:16px;height:16px;border:1.5px solid var(--ink);border-radius:3px}
+.sig-name{font-weight:600;font-size:15px;margin-top:22px;font-family:var(--f-body)}
+
+/* Terms */
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.terms .tile ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px;display:grid;gap:6px}
+
+/* Why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2f2d26;border:1px solid #2f2d26;border-radius:8px;overflow:hidden}
+.why div{background:var(--ink);padding:26px}
+.why h3{color:#fff;font-size:18px}
+.why p{color:var(--on-ink-muted);font-size:14.5px;margin-top:8px}
+.why .big{font-family:var(--f-display);color:var(--gold);font-size:30px;line-height:1;margin-bottom:12px;display:block}
+
+/* Approval */
+.next-steps{list-style:none;margin:0;padding:0;counter-reset:n;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.next-steps li{counter-increment:n;border-top:3px solid var(--gold);padding-top:14px}
+.next-steps li::before{content:"Step " counter(n);font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.next-steps b{display:block;margin-top:6px;font-size:16px}
+.next-steps span{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.sign{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:48px}
+.sign .tile{padding:26px}
+.sign h3{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);font-weight:500}
+.sign .org{font-size:18px;font-weight:700;margin-top:6px}
+.sig-line{border-bottom:1px solid var(--ink);height:46px;margin-top:20px}
+.sig-lbl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:6px}
+
+footer.foot{background:var(--ink);color:var(--on-ink-muted);font-size:13px}
+footer.foot .wrap{padding-block:36px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer.foot img{width:64px}
+footer.foot .fl{display:flex;gap:16px;align-items:center}
+footer.foot b{color:#fff;display:block;font-size:14px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:960px){
+  .g4,.objectives{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3,.why,.deliv,.typespec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .phases,.next-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow div{border-left:1px solid #2f2d26!important}
+  .flow div::after{display:none}
+  .body-indent{margin-left:0}
+  .sec-head{grid-template-columns:1fr;gap:6px}
+  .feature-row,.profile{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  section.sec{padding-block:56px}
+  .cover-inner{grid-template-columns:minmax(0,1fr);padding-block:56px 32px}
+  .cover-logo{width:200px;justify-self:start;order:-1}
+  .seal{display:none}
+  .cover-meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .options,.g2,.g3,.g4,.objectives,.why,.deliv,.terms,.pagecards,.typespec,.compare,.scope-note,.sign,.phases,.next-steps,.flow{grid-template-columns:minmax(0,1fr)}
+  .swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ba{grid-template-columns:minmax(0,1fr)}
+  .ba .arrow{transform:rotate(90deg);height:30px}
+  .card-profile dl{grid-template-columns:minmax(0,1fr)}
+  .card-profile dt{padding-top:6px}
+  .price-table th,.price-table td{padding:12px}
+}
+@media print{
+  .toc{display:none}
+  section.sec{break-inside:auto;padding-block:40px}
+  .tile,.mock,.phone,.price-table tr{break-inside:avoid}
+  .cover,.band-dark,footer.foot,.s-nav,.adm-side{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="i-ms" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.7c0 2.9 1.2 5.5 3.2 7.3v3.5l3.1-1.7c1.1.3 2.4.5 3.7.5 5.6 0 10-4.1 10-9.7S17.6 2 12 2zm1 13l-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l3 3.5V16h-7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6" cy="17.5" r="1.8" fill="currentColor"/><circle cx="17" cy="17.5" r="1.8" fill="currentColor"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="2" fill="currentColor"/><path d="M3 17l5-4 4 3 3-2 6 4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 19h20l-2-4H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v6M12 7.5v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= COVER ================= -->
+<header class="cover" id="top">
+  <div class="cover-photo" aria-hidden="true"></div>
+  <span class="seal" aria-hidden="true">日本車両</span>
+  <div class="wrap">
+    <div class="cover-inner">
+      <div>
+        <div class="cover-tag">Website Development Proposal</div>
+        <h1>Nihon Shario Trader Corporation</h1>
+        <p class="sub">Premium Corporate Website &amp; Vehicle Marketplace</p>
+        <p class="client">A digital dealership platform for Cebu's Japan surplus specialist: a showroom that is open at all hours, an inventory buyers can search, and a direct line to your sales team on WhatsApp or Messenger.</p>
+      </div>
+      <img class="cover-logo" src="/nihon-shario-proposal/logo.png" alt="Nihon Shario Trader Corporation, Cebu, Japan Surplus Specialist emblem">
+    </div>
+    <dl class="cover-meta">
+      <div><dt>Prepared for</dt><dd>Management, Nihon Shario Trader Corporation</dd></div>
+      <div><dt>Prepared by</dt><dd>AutoToolKitPH</dd></div>
+      <div><dt>Date</dt><dd>November 28, 2026</dd></div>
+      <div><dt>Proposal no.</dt><dd><span class="ph">[NST-WEB-0001]</span></dd></div>
+    </dl>
+  </div>
+</header>
+
+<!-- ================= TOC ================= -->
+<nav class="toc" aria-label="Contents">
+  <div class="wrap">
+    <span class="eyebrow">Contents</span>
+    <ol>
+      <li><a href="#summary">Executive Summary</a></li>
+      <li><a href="#business">Understanding Your Business</a></li>
+      <li><a href="#objectives">Project Objectives</a></li>
+      <li><a href="#concept">Website Concept &amp; Design</a></li>
+      <li><a href="#pages">Website Pages &amp; Features</a></li>
+      <li><a href="#admin">Admin Management System</a></li>
+      <li><a href="#whatsapp">Inquiries: WhatsApp &amp; Messenger</a></li>
+      <li><a href="#mobile">Mobile Experience</a></li>
+      <li><a href="#scope">Scope &amp; Deliverables</a></li>
+      <li><a href="#timeline">Development Timeline</a></li>
+      <li><a href="#investment">Investment &amp; Pricing</a></li>
+      <li><a href="#terms">Terms &amp; Conditions</a></li>
+      <li><a href="#why">Why Invest in a Website</a></li>
+      <li><a href="#approval">Next Steps &amp; Approval</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+
+<!-- 01 EXECUTIVE SUMMARY -->
+<section class="sec" id="summary">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <div><span class="eyebrow">Executive Summary</span><h2>More than a company website. A digital dealership.</h2></div>
+    </div>
+    <div class="body-indent">
+      <div class="prose">
+        <p>Nihon Shario Trader Corporation supplies quality Japan surplus heavy equipment, heavy trucks, light trucks and commercial vehicles from Lapu-Lapu City, Cebu. Today, most buyers discover your units through Facebook posts, which move down the feed within days and are hard to browse by category.</p>
+        <p>We propose a custom website with a built-in vehicle marketplace. Every unit gets its own page with photos, specifications, price and availability. Buyers can search and filter the full inventory from any phone or computer, and one tap opens a chat with your sales team on WhatsApp or Facebook Messenger, with the unit already identified. With the recommended Premium option, your team also adds, edits and marks units as sold from a simple admin panel, without calling a developer.</p>
+        <p>Two options are offered: a <b>Static Website at ₱20,000</b>, and the recommended <b>Premium Corporate Website &amp; Vehicle Marketplace at ₱35,000</b>, which adds the admin dashboard.</p>
+      </div>
+      <div class="grid g3" style="margin-top:36px">
+        <div class="tile"><div class="ico"><svg><use href="#i-shield"/></svg></div><h3>Stronger brand credibility</h3><p>A polished online presence that matches the quality of the units you sell, for individual buyers, contractors and fleet owners.</p></div>
+        <div class="tile"><div class="ico"><svg><use href="#i-grid"/></svg></div><h3>An organized inventory</h3><p>All available, reserved and sold units in one searchable place, sorted by category and brand, with one link to share.</p></div>
+        <div class="tile"><div class="ico"><svg><use href="#i-wa"/></svg></div><h3>More qualified inquiries</h3><p>Buyers reach you on WhatsApp or Messenger after seeing photos, specs and status, so conversations start closer to a sale.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 BUSINESS -->
+<section class="sec" id="business">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <div><span class="eyebrow">Understanding the Client's Business</span><h2>Japan surplus specialist, based in Cebu</h2>
+        <p class="lede">The profile below is taken from your current Facebook page and company logo. The website will carry these details exactly.</p></div>
+    </div>
+    <div class="profile">
+      <div class="card-profile">
+        <img src="/nihon-shario-proposal/logo.png" alt="">
+        <dl>
+          <dt>Company</dt><dd>Nihon Shario Trader Corporation</dd>
+          <dt>Identity</dt><dd>Japan Surplus Specialist, Cebu</dd>
+          <dt>Industry</dt><dd>Commercial Truck Dealership</dd>
+          <dt>Location</dt><dd>Lapu-Lapu City, Cebu, Philippines 6015</dd>
+          <dt>Products</dt><dd>Heavy equipment, heavy trucks, light trucks, commercial vehicles</dd>
+          <dt>Mobile</dt><dd>0927 624 3045</dd>
+          <dt>WhatsApp</dt><dd>+63 927 624 3045</dd>
+          <dt>Email</dt><dd>nihonshariofatima@gmail.com</dd>
+          <dt>Facebook</dt><dd>Nihon Shario Trader Corporation</dd>
+        </dl>
+      </div>
+      <div>
+        <div class="prose">
+          <p>Your business sells high-value units where buyers want to see real photos, check the details and talk to a person before they commit. Facebook has served well for reaching people in Cebu. As the inventory grows, a page built for posting updates starts to limit how buyers can explore it.</p>
+        </div>
+        <div class="compare" style="margin-top:24px">
+          <div class="now">
+            <h4>Facebook only, today</h4>
+            <ul>
+              <li>Units are scattered across many posts and move down the feed quickly</li>
+              <li>No way to filter by category, brand or availability</li>
+              <li>Buyers message to ask basic details already posted somewhere</li>
+              <li>Sold units can still look available in older posts</li>
+              <li>No single link to share the complete inventory</li>
+            </ul>
+          </div>
+          <div class="next">
+            <h4>With the proposed website</h4>
+            <ul>
+              <li>Every unit has a permanent page with photos and specifications</li>
+              <li>Search and filters by category, brand, price and availability</li>
+              <li>Buyers arrive on WhatsApp or Messenger already informed about the unit</li>
+              <li>Available, Reserved and Sold status updated in one click</li>
+              <li>One professional web address for cards, ads and Facebook</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 OBJECTIVES -->
+<section class="sec" id="objectives">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <div><span class="eyebrow">Project Objectives</span><h2>Eight things this website is built to do</h2></div>
+    </div>
+    <div class="objectives">
+      <div><h3>Professional presence</h3><p>Establish a corporate home online that represents the company at its best.</p></div>
+      <div><h3>Credibility and trust</h3><p>Give buyers the confidence that comes from a well-run dealership.</p></div>
+      <div><h3>Showcase the units</h3><p>Present trucks and heavy equipment with large, clear photographs.</p></div>
+      <div><h3>One organized platform</h3><p>Keep every listing in a single place that is easy to browse.</p></div>
+      <div><h3>Easy unit inquiries</h3><p>Let customers ask about a specific unit in a single tap.</p></div>
+      <div><h3>WhatsApp &amp; Messenger leads</h3><p>Send qualified inquiries to the chat apps your buyers already use.</p></div>
+      <div><h3>Beyond Facebook posts</h3><p>Reduce reliance on social posts as the main product showcase.</p></div>
+      <div><h3>Business-ready image</h3><p>Present well to individual buyers, contractors and corporate fleets.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 CONCEPT -->
+<section class="sec band-dark" id="concept">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <div><span class="eyebrow">Proposed Website Concept &amp; Design Direction</span><h2>A premium showroom, in your own colors</h2>
+        <p class="lede">The design takes its cues from your emblem: deep black, metallic gold and emerald green, with the measured, precise feel of Japanese corporate design. Large photography carries the page; gold is saved for the actions that matter.</p></div>
+    </div>
+
+    <div class="swatches">
+      <div class="sw"><i style="background:#111111"></i><div><b>Deep Black</b><span>#111111</span></div></div>
+      <div class="sw"><i style="background:#D4AF37"></i><div><b>Metallic Gold</b><span>#D4AF37</span></div></div>
+      <div class="sw"><i style="background:#087443"></i><div><b>Emerald Green</b><span>#087443</span></div></div>
+      <div class="sw"><i style="background:#FFFFFF"></i><div><b>White</b><span>#FFFFFF</span></div></div>
+      <div class="sw"><i style="background:#F5F5F5"></i><div><b>Light Gray</b><span>#F5F5F5</span></div></div>
+    </div>
+    <div class="typespec">
+      <div class="tile"><span class="k">Display</span><p style="font-family:var(--f-display);font-size:26px;color:#fff;margin:0">Nihon Shario</p><p>Classical capitals that echo the lettering in your emblem. Used sparingly for the brand name and key titles.</p></div>
+      <div class="tile"><span class="k">Headings &amp; text</span><p style="font-family:var(--f-body);font-weight:800;font-size:24px;color:#fff;margin:0">Heavy Trucks</p><p>A strong, industrial sans-serif that reads clearly on phones and in spec tables.</p></div>
+      <div class="tile"><span class="k">Specifications</span><p style="font-family:var(--f-mono);font-size:20px;color:var(--gold-soft);margin:0">YEAR · ENGINE · HRS</p><p>A technical face for labels and figures, like the data plate on a machine.</p></div>
+    </div>
+    <div class="principles">
+      <span class="chip">Large, real unit photography</span><span class="chip">Generous spacing</span><span class="chip">Gold for primary actions only</span><span class="chip">Emerald for availability and trust</span><span class="chip">Subtle, smooth transitions</span><span class="chip">No clutter, no cartoon icons</span>
+    </div>
+
+    <div style="margin-top:56px">
+      <div class="mock" data-w="1200">
+        <div class="canvas" style="--w:1200px">
+          <div class="browser">
+            <div class="bbar"><i></i><i></i><i></i><div class="url">https://<span>[ proposed domain ]</span></div></div>
+            <div class="s-nav">
+              <div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>NIHON SHARIO TRADER</b><small>Japan Surplus Specialist · Cebu</small></div></div>
+              <div class="s-links"><span class="on">Home</span><span>Inventory</span><span>About Us</span><span>Contact</span></div>
+              <span style="display:flex;gap:8px"><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span></span>
+            </div>
+            <div class="s-hero">
+              <div class="in">
+                <div class="kick">Japan Surplus Specialist · Lapu-Lapu City, Cebu</div>
+                <h1>Quality Japanese Surplus Vehicles &amp; Heavy Equipment.</h1>
+                <p>Reliable Units. Competitive Prices. Trusted Service.</p>
+                <div class="cta"><span class="btn btn-gold">Explore Our Inventory <svg><use href="#i-arrow"/></svg></span><span class="btn btn-line"><svg><use href="#i-wa"/></svg>Contact Us on WhatsApp</span></div>
+              </div>
+            </div>
+            <div class="s-trust">
+              <div><svg><use href="#i-shield"/></svg>Quality Japan surplus units</div>
+              <div><svg><use href="#i-truck"/></svg>Trucks &amp; heavy equipment</div>
+              <div><svg><use href="#i-pin"/></svg>Lapu-Lapu City, Cebu</div>
+              <div><svg><use href="#i-clock"/></svg>Inquiries on WhatsApp &amp; Messenger</div>
+            </div>
+            <div class="s-sec">
+              <div class="s-sec-h"><div><small>Browse by category</small><h2>Our Product Categories</h2></div><a>View all units →</a></div>
+              <div class="s-cats">
+                <div class="s-cat"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><span><small>Category</small>Heavy Equipment</span></div>
+                <div class="s-cat"><img src="/nihon-shario-proposal/dumptruck.jpg" alt=""><span><small>Category</small>Heavy Trucks</span></div>
+                <div class="s-cat"><img src="/nihon-shario-proposal/isuzu2.jpg" alt=""><span><small>Category</small>Light Trucks</span></div>
+                <div class="s-cat"><img src="/nihon-shario-proposal/van.jpg" alt=""><span><small>Category</small>Commercial Vehicles</span></div>
+              </div>
+            </div>
+            <div class="s-sec" style="background:#fafaf8;padding-top:34px">
+              <div class="s-sec-h"><div><small>Hand-picked units</small><h2>Featured Inventory</h2></div><a>See full inventory →</a></div>
+              <div class="s-grid">
+                <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Heavy Equipment</div><h4>Hydraulic Excavator</h4><div class="u-meta"><span>Brand · Model</span><span>20XX</span></div><div class="u-price">Inquire for Price</div></div></div>
+                <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/dumptruck.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Heavy Trucks</div><h4>10-Wheeler Dump Truck</h4><div class="u-meta"><span>Brand · Model</span><span>Manual</span></div><div class="u-price">₱ X,XXX,XXX</div></div></div>
+                <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/isuzu2.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-re">Reserved</span></div><div class="u-body"><div class="cat">Light Trucks</div><h4>Dropside Light Truck</h4><div class="u-meta"><span>Isuzu · Model</span><span>Manual</span></div><div class="u-price">₱ X,XXX,XXX</div></div></div>
+                <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/van.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Commercial Vehicles</div><h4>Mini Van</h4><div class="u-meta"><span>Suzuki · Model</span><span>20XX</span></div><div class="u-price">Inquire for Price</div></div></div>
+              </div>
+            </div>
+            <div class="s-why">
+              <div><i></i><b>Quality Japan surplus</b><small>Units sourced from Japan and presented with real photos.</small></div>
+              <div><i></i><b>Clear information</b><small>Specifications, price and status shown on every unit.</small></div>
+              <div><i></i><b>Fast replies</b><small>Talk to the sales team on WhatsApp or Messenger.</small></div>
+              <div><i></i><b>Based in Cebu</b><small>Visit and inspect units in Lapu-Lapu City.</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-caption"><span><b>Mockup A</b> &nbsp;Home page, desktop</span><span>Concept design. Listings marked “Sample” are placeholders until real units are uploaded.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PAGES -->
+<section class="sec" id="pages">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <div><span class="eyebrow">Website Pages &amp; Features</span><h2>Five pages, each with one clear job</h2>
+        <p class="lede">The site stays simple to navigate: buyers understand what you sell, find a unit, check the details and contact you, usually within a minute.</p></div>
+    </div>
+
+    <div class="pagecards">
+      <div class="pagecard"><div class="letter">A</div><div><h3>Home</h3><p>Introduces the company and moves visitors straight into the inventory or onto WhatsApp.</p><ul><li>Hero banner</li><li>Company introduction</li><li>Featured inventory</li><li>Product categories</li><li>Why choose us</li><li>Recently added units</li><li>Inquiry section</li><li>Contact &amp; footer</li></ul></div></div>
+      <div class="pagecard"><div class="letter">B</div><div><h3>Inventory Marketplace</h3><p>The full catalog of units, searchable and filterable, on any device.</p><ul><li>Search</li><li>Category filter</li><li>Brand filter</li><li>Availability filter</li><li>Price filter</li><li>WhatsApp &amp; Messenger on every card</li></ul></div></div>
+      <div class="pagecard"><div class="letter">C</div><div><h3>Vehicle Details</h3><p>A dedicated page for every unit, made to answer a buyer's first questions.</p><ul><li>Photo gallery</li><li>Description</li><li>Year model</li><li>Engine</li><li>Transmission</li><li>Mileage or hours</li><li>Price</li><li>Status</li><li>WhatsApp &amp; Messenger inquiry</li></ul></div></div>
+      <div class="pagecard"><div class="letter">D</div><div><h3>About Us</h3><p>Who Nihon Shario Trader Corporation is, what it sells and how it serves customers. Written only from facts you provide.</p><ul><li>Company introduction</li><li>Business identity</li><li>Products</li><li>Commitment to quality</li><li>Customer service</li></ul></div></div>
+      <div class="pagecard"><div class="letter">E</div><div><h3>Contact Us</h3><p>Every way to reach you, plus a map to your Lapu-Lapu City location.</p><ul><li>Mobile number</li><li>WhatsApp</li><li>Messenger</li><li>Email</li><li>Business location</li><li>Google Maps</li><li>Inquiry form</li><li>Facebook link</li></ul></div></div>
+      <div class="pagecard" style="background:var(--mist)"><div class="letter">+</div><div><h3>On every page</h3><p>Elements that keep buyers one tap away from your sales team.</p><ul><li>Floating WhatsApp &amp; Messenger buttons</li><li>Sticky navigation</li><li>Contact details in footer</li><li>Fast-loading photos</li></ul></div></div>
+    </div>
+
+    <div class="feature-row">
+      <div>
+        <span class="eyebrow">B · Inventory Marketplace</span>
+        <h3 style="margin-top:8px">Find the right unit in a few taps</h3>
+        <p class="prose">Every listing card shows what a buyer needs to decide whether to look closer: photo, unit name, brand and model, year, transmission, price or “Inquire for Price”, and a clear availability status.</p>
+        <ul class="ticks">
+          <li>Search by name, brand or model<span class="opt2">Option 2</span></li>
+          <li>Filter by category, brand, availability and price range<span class="opt2">Option 2</span></li>
+          <li>Status badges: Available, Reserved, Sold</li>
+          <li>View Details, WhatsApp and Messenger buttons on every card</li>
+        </ul>
+        <div class="value"><b>Business value</b>Buyers browse the whole stock on their own time, then contact you about the units that fit their need.</div>
+      </div>
+      <div>
+        <span class="eyebrow">C · Vehicle Details</span>
+        <h3 style="margin-top:8px">A full presentation for every unit</h3>
+        <p class="prose">Each unit page works like a printed spec sheet with a photo gallery. The WhatsApp and Messenger buttons identify the unit, so your team knows exactly what the buyer is asking about.</p>
+        <ul class="ticks">
+          <li>Multiple photographs with a gallery viewer</li>
+          <li>Year model, engine, transmission, mileage or operating hours</li>
+          <li>Price and availability shown up front</li>
+          <li>WhatsApp and Messenger inquiry for that specific unit</li>
+        </ul>
+        <div class="value"><b>Business value</b>Fewer repeated questions, and inquiries that start with the unit already identified.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:44px">
+      <div class="mock" data-w="1200">
+        <div class="canvas" style="--w:1200px">
+          <div class="browser">
+            <div class="bbar"><i></i><i></i><i></i><div class="url">https://[ proposed domain ]/inventory</div></div>
+            <div class="s-nav">
+              <div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>NIHON SHARIO TRADER</b><small>Japan Surplus Specialist · Cebu</small></div></div>
+              <div class="s-links"><span>Home</span><span class="on">Inventory</span><span>About Us</span><span>Contact</span></div>
+              <span style="display:flex;gap:8px"><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span></span>
+            </div>
+            <div class="inv">
+              <aside class="filters">
+                <h5>Search</h5>
+                <div class="f-search"><svg><use href="#i-search"/></svg>Search units, brand, model…</div>
+                <h5>Category</h5>
+                <div class="f-opt on"><i></i>Heavy Equipment</div>
+                <div class="f-opt"><i></i>Heavy Trucks</div>
+                <div class="f-opt on"><i></i>Light Trucks</div>
+                <div class="f-opt"><i></i>Commercial Vehicles</div>
+                <h5>Brand</h5>
+                <div class="f-opt"><i></i>Isuzu</div>
+                <div class="f-opt"><i></i>Suzuki</div>
+                <div class="f-opt"><i></i>Hino</div>
+                <div class="f-opt"><i></i>Komatsu</div>
+                <div class="f-opt"><i></i>More brands…</div>
+                <h5>Availability</h5>
+                <div class="f-opt on"><i></i>Available</div>
+                <div class="f-opt"><i></i>Reserved</div>
+                <div class="f-opt"><i></i>Sold</div>
+                <h5>Price range</h5>
+                <div class="range"></div>
+                <div style="display:flex;justify-content:space-between;color:#888;font-size:11px"><span>₱ Min</span><span>₱ Max</span></div>
+              </aside>
+              <div>
+                <div class="inv-top"><div><h2>Inventory</h2><p>Japan surplus trucks and heavy equipment</p></div><span class="btn btn-outline" style="font-size:12px;padding:8px 12px">Sort: Newest first</span></div>
+                <div class="tabs"><span>All units</span><span class="on">Heavy Equipment</span><span class="on">Light Trucks</span><span>Heavy Trucks</span><span>Commercial Vehicles</span></div>
+                <div class="s-grid three">
+                  <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Heavy Equipment</div><h4>Hydraulic Excavator</h4><div class="u-meta"><span>Brand · Model</span><span>20XX</span><span>X,XXX hrs</span></div><div class="u-price">Inquire for Price</div><div class="u-actions"><span class="btn btn-outline">View Details</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span></div></div></div>
+                  <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/isuzu2.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Light Trucks</div><h4>Dropside Light Truck</h4><div class="u-meta"><span>Isuzu · Model</span><span>20XX</span><span>Manual</span></div><div class="u-price">₱ X,XXX,XXX</div><div class="u-actions"><span class="btn btn-outline">View Details</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span></div></div></div>
+                  <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/loader.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Heavy Equipment</div><h4>Wheel Loader</h4><div class="u-meta"><span>Brand · Model</span><span>20XX</span><span>X,XXX hrs</span></div><div class="u-price">₱ X,XXX,XXX</div><div class="u-actions"><span class="btn btn-outline">View Details</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span></div></div></div>
+                  <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/kei.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-re">Reserved</span></div><div class="u-body"><div class="cat">Light Trucks</div><h4>Mini Truck</h4><div class="u-meta"><span>Suzuki · Model</span><span>20XX</span><span>Manual</span></div><div class="u-price">₱ XXX,XXX</div><div class="u-actions"><span class="btn btn-outline">View Details</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span></div></div></div>
+                  <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/isuzu.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-so">Sold</span></div><div class="u-body"><div class="cat">Light Trucks</div><h4>Light Truck</h4><div class="u-meta"><span>Isuzu · Model</span><span>20XX</span><span>Manual</span></div><div class="u-price">Sold</div><div class="u-actions"><span class="btn btn-outline">View Details</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span></div></div></div>
+                  <div class="u-card"><div class="u-img"><img src="/nihon-shario-proposal/dumptruck.jpg" alt=""><span class="sample">SAMPLE</span><span class="pill p-av">Available</span></div><div class="u-body"><div class="cat">Heavy Trucks</div><h4>10-Wheeler Dump Truck</h4><div class="u-meta"><span>Brand · Model</span><span>20XX</span><span>Manual</span></div><div class="u-price">Inquire for Price</div><div class="u-actions"><span class="btn btn-outline">View Details</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-caption"><span><b>Mockup B</b> &nbsp;Inventory marketplace with filters</span><span>Search and filters are part of Option 2. Brands shown are examples; the list builds itself from your actual units.</span></div>
+    </div>
+
+    <div style="margin-top:44px">
+      <div class="mock" data-w="1200">
+        <div class="canvas" style="--w:1200px">
+          <div class="browser">
+            <div class="bbar"><i></i><i></i><i></i><div class="url">https://[ proposed domain ]/inventory/hydraulic-excavator</div></div>
+            <div class="s-nav">
+              <div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>NIHON SHARIO TRADER</b><small>Japan Surplus Specialist · Cebu</small></div></div>
+              <div class="s-links"><span>Home</span><span class="on">Inventory</span><span>About Us</span><span>Contact</span></div>
+              <span style="display:flex;gap:8px"><span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Messenger</span><span class="btn btn-wa"><svg><use href="#i-wa"/></svg>WhatsApp</span></span>
+            </div>
+            <div class="crumb">Home / Inventory / Heavy Equipment / Hydraulic Excavator</div>
+            <div class="ud">
+              <div>
+                <div class="gal-main"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><span class="sample">SAMPLE</span><span class="count">1 / 12 photos</span></div>
+                <div class="thumbs"><div class="on"><img src="/nihon-shario-proposal/excavator.jpg" alt=""></div><div><img src="/nihon-shario-proposal/loader.jpg" alt=""></div><div><img src="/nihon-shario-proposal/fleet.jpg" alt="" style="object-position:55% 30%"></div><div><img src="/nihon-shario-proposal/dumptruck.jpg" alt=""></div><div><img src="/nihon-shario-proposal/fleet.jpg" alt="" style="object-position:40% 20%"></div></div>
+              </div>
+              <div class="ud-panel">
+                <span class="pill p-av">Available</span>
+                <h1>Hydraulic Excavator</h1>
+                <div class="bm">Brand · Model · Heavy Equipment</div>
+                <div class="ud-price"><div><small>Price</small><b>Inquire for Price</b></div><div style="text-align:right"><small>Location</small><b style="font-size:14px">Lapu-Lapu City, Cebu</b></div></div>
+                <div class="specs">
+                  <div><small>Year model</small><b>20XX</b></div>
+                  <div><small>Engine</small><b>Per unit</b></div>
+                  <div><small>Transmission</small><b>Per unit</b></div>
+                  <div><small>Operating hours</small><b>X,XXX hrs</b></div>
+                  <div><small>Category</small><b>Heavy Equipment</b></div>
+                  <div><small>Stock no.</small><b>NST-XXXX</b></div>
+                </div>
+                <div class="ud-cta">
+                  <span class="btn btn-wa"><svg><use href="#i-wa"/></svg>Inquire on WhatsApp</span>
+                  <span class="btn btn-ms"><svg><use href="#i-ms"/></svg>Inquire on Messenger</span>
+                  <span class="btn btn-outline">Call 0927 624 3045</span>
+                </div>
+                <div class="wa-preview"><b>WhatsApp message:</b> “Hello! I am interested in your Hydraulic Excavator. Can you provide more details, pricing, and availability?”</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mock-caption"><span><b>Mockup C</b> &nbsp;Vehicle details page</span><span>Specification values are placeholders; each unit shows the details your team enters.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ADMIN -->
+<section class="sec" id="admin">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <div><span class="eyebrow">Proposed Admin Management System</span><span class="opt2">Option 2</span><h2>Your team runs the inventory. No developer needed.</h2>
+        <p class="lede">A private, password-protected dashboard where authorized staff manage every listing from a computer or phone. When a unit arrives, is reserved or sells, the website reflects it within minutes.</p></div>
+    </div>
+
+    <div class="mock" data-w="1200">
+      <div class="canvas" style="--w:1200px">
+        <div class="browser">
+          <div class="bbar"><i></i><i></i><i></i><div class="url">https://[ proposed domain ]/admin</div></div>
+          <div class="adm">
+            <div class="adm-side">
+              <div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b style="font-size:13px">NST Admin</b><small>Inventory Manager</small></div></div>
+              <a class="on"><svg><use href="#i-grid"/></svg>Dashboard</a>
+              <a><svg><use href="#i-list"/></svg>All Listings</a>
+              <a><svg><use href="#i-plus"/></svg>Add New Unit</a>
+              <a><svg><use href="#i-tag"/></svg>Categories</a>
+              <a><svg><use href="#i-photo"/></svg>Photo Library</a>
+              <a><svg><use href="#i-chat"/></svg>Inquiries <em>3</em></a>
+            </div>
+            <div class="adm-main">
+              <div class="adm-top"><div><h2>Inventory Overview</h2><p>Sample data for illustration</p></div><span class="btn btn-gold"><svg><use href="#i-plus"/></svg>Add New Unit</span></div>
+              <div class="stats">
+                <div class="stat"><small>Total listings</small><b>24</b><i style="background:var(--ink)"></i></div>
+                <div class="stat"><small>Available</small><b>17</b><i style="background:var(--emerald)"></i></div>
+                <div class="stat"><small>Reserved</small><b>4</b><i style="background:var(--amber)"></i></div>
+                <div class="stat"><small>Sold</small><b>3</b><i style="background:var(--red)"></i></div>
+              </div>
+              <div class="adm-cols">
+                <div class="panel">
+                  <h3>Recent listings <span>View all</span></h3>
+                  <table class="lst">
+                    <thead><tr><th>Unit</th><th>Category</th><th>Price</th><th>Status</th><th></th></tr></thead>
+                    <tbody>
+                      <tr><td><div class="th"><img src="/nihon-shario-proposal/excavator.jpg" alt="">Hydraulic Excavator</div></td><td>Heavy Equipment</td><td>On inquiry</td><td><span class="pill p-av">Available</span></td><td class="act">Edit · Delete</td></tr>
+                      <tr><td><div class="th"><img src="/nihon-shario-proposal/isuzu2.jpg" alt="">Dropside Light Truck</div></td><td>Light Trucks</td><td>₱ X,XXX,XXX</td><td><span class="pill p-re">Reserved</span></td><td class="act">Edit · Delete</td></tr>
+                      <tr><td><div class="th"><img src="/nihon-shario-proposal/dumptruck.jpg" alt="">10-Wheeler Dump Truck</div></td><td>Heavy Trucks</td><td>₱ X,XXX,XXX</td><td><span class="pill p-av">Available</span></td><td class="act">Edit · Delete</td></tr>
+                      <tr><td><div class="th"><img src="/nihon-shario-proposal/kei.jpg" alt="">Mini Truck</div></td><td>Light Trucks</td><td>₱ XXX,XXX</td><td><span class="pill p-so">Sold</span></td><td class="act">Edit · Delete</td></tr>
+                      <tr><td><div class="th"><img src="/nihon-shario-proposal/van.jpg" alt="">Mini Van</div></td><td>Commercial</td><td>On inquiry</td><td><span class="pill p-av">Available</span></td><td class="act">Edit · Delete</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="panel">
+                  <h3>Customer inquiries <span>Open inbox</span></h3>
+                  <div class="inq"><small>Today</small><b>Website form · Light trucks</b><span>Asking about financing and viewing schedule…</span></div>
+                  <div class="inq"><small>Today</small><b>Website form · Hydraulic Excavator</b><span>Requesting operating hours and photos of undercarriage…</span></div>
+                  <div class="inq"><small>Yesterday</small><b>Website form · General</b><span>Looking for a 6-wheeler for a hardware business…</span></div>
+                  <div class="inq" style="border-bottom:none;color:#888;font-size:12px">Sample entries. Names and contact details are kept private.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mock-caption"><span><b>Mockup D</b> &nbsp;Admin dashboard</span><span>All figures and entries are illustrative.</span></div>
+
+    <div class="grid g4" style="margin-top:44px">
+      <div class="tile"><span class="k">Listings</span><h3>Add, edit, remove</h3><p>Create a listing with a simple form. Edit any detail later, or remove it entirely.</p></div>
+      <div class="tile"><span class="k">Photos</span><h3>Upload many at once</h3><p>Upload multiple photos per unit from a phone or computer. Images are resized for fast loading.</p></div>
+      <div class="tile"><span class="k">Details</span><h3>Specs and prices</h3><p>Update year, engine, transmission, mileage or hours, and set a price or “Inquire for Price”.</p></div>
+      <div class="tile"><span class="k">Status</span><h3>Available · Reserved · Sold</h3><p>Change a unit's status in one click. The badge updates across the site immediately.</p></div>
+      <div class="tile"><span class="k">Overview</span><h3>Inventory at a glance</h3><p>See totals by status and the latest listings as soon as you log in.</p></div>
+      <div class="tile"><span class="k">Categories</span><h3>Organize the catalog</h3><p>Manage the four main categories and add new ones as the business grows.</p></div>
+      <div class="tile"><span class="k">Inquiries</span><h3>Read form messages</h3><p>Messages from the website's contact form are collected in one inbox.</p></div>
+      <div class="tile"><span class="k">Access</span><h3>Secure staff logins</h3><p>Only authorized personnel can sign in and make changes.</p></div>
+    </div>
+
+    <div class="ba">
+      <div class="tile" style="background:var(--mist)">
+        <span class="k">Without an admin system</span>
+        <h3>A new unit arrives</h3>
+        <ol class="steps"><li>Take photos and write the details</li><li>Send everything to a web developer</li><li>Wait for the update to be scheduled</li><li>Pay for each change, then repeat when it sells</li></ol>
+      </div>
+      <div class="arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></div>
+      <div class="tile" style="border-color:var(--emerald);background:var(--emerald-soft)">
+        <span class="k" style="color:var(--emerald)">With your admin dashboard</span>
+        <h3>A new unit arrives</h3>
+        <ol class="steps"><li>Log in from your phone or office computer</li><li>Fill in the unit form and upload photos</li><li>Click Publish. It is live on the website</li><li>When it sells, switch the status to Sold</li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 WHATSAPP -->
+<section class="sec band-dark" id="whatsapp">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">07</div>
+      <div><span class="eyebrow">Customer Inquiry: WhatsApp &amp; Messenger</span><h2>Every page leads to a conversation, in the buyer&rsquo;s choice of app</h2>
+        <p class="lede">Buyers choose how to reach you. WhatsApp opens a chat with your business number, +63 927 624 3045. Messenger opens a chat with your Facebook page, Nihon Shario Trader Corporation, where many customers already talk to you. Either way, the unit the buyer was viewing is identified.</p></div>
+    </div>
+    <div class="flow">
+      <div><small>Step 1</small><b>Buyer finds a unit</b><p>Through Google, Facebook or a shared link, they land on a vehicle page.</p></div>
+      <div><small>Step 2</small><b>Picks WhatsApp or Messenger</b><p>On the inventory card, the details page or the floating buttons.</p></div>
+      <div><small>Step 3</small><b>The chat opens</b><p>The unit is named in the message, ready for the buyer to send.</p></div>
+      <div><small>Step 4</small><b>Your team replies</b><p>Sales staff know which unit is in question and can answer on price and viewing.</p></div>
+    </div>
+
+    <div class="feature-row" style="margin-top:56px;align-items:center">
+      <div>
+        <h3 style="color:#fff">What the buyer's message looks like</h3>
+        <p class="prose" style="color:var(--on-ink-muted)">Each inquiry button carries the unit's name. For example, from the Hydraulic Excavator page:</p>
+        <p class="code" style="margin-top:16px">“Hello! I am interested in your Hydraulic Excavator. Can you provide more details, pricing, and availability?”</p>
+        <ul class="ticks">
+          <li>Floating WhatsApp and Messenger buttons on every page</li>
+          <li>Both buttons on every inventory card and vehicle page</li>
+          <li>WhatsApp messages pre-filled with the specific unit name</li>
+          <li>Messenger opens your Facebook page chat and copies the unit name and link, so the buyer pastes it in one tap</li>
+          <li>Messenger inquiries arrive in the same Facebook inbox your team uses today</li>
+          <li>Phone, email and Facebook always one tap away</li>
+        </ul>
+        <div class="value"><b>Business value</b>Conversations start with the unit already identified, which saves time for your team and gets the buyer an answer faster.</div>
+      </div>
+      <div class="phones">
+        <div>
+          <div class="phone"><div class="screen">
+            <div class="notch"></div>
+            <div class="wa-head"><span class="av"></span><div><b>Nihon Shario Trader Corp.</b><small>Business account</small></div></div>
+            <div class="wa-body">
+              <div class="bub out"><div class="unitref"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><div><b>Hydraulic Excavator</b><br>[ proposed domain ]</div></div>Hello! I am interested in your Hydraulic Excavator. Can you provide more details, pricing, and availability?<small>10:42 ✓✓</small></div>
+              <div class="bub in">Good day! Thank you for your inquiry. The unit is available for viewing in Lapu-Lapu City. May we know when you'd like to visit?<small>10:44</small></div>
+            </div>
+            <div class="wa-input"><div></div><i></i></div>
+          </div></div>
+          <p class="phone-cap"><b>WhatsApp</b>Pre-filled inquiry, illustrative</p>
+        </div>
+        <div>
+          <div class="phone"><div class="screen">
+            <div class="notch"></div>
+            <div class="ms-head"><span class="av"></span><div><b>Nihon Shario Trader Corporation</b><small>Facebook page</small></div></div>
+            <div class="ms-body">
+              <div class="bub ms-out"><div class="unitref"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><div><b>Hydraulic Excavator</b><br>[ proposed domain ]</div></div>Hello! I am interested in your Hydraulic Excavator. Can you provide more details, pricing, and availability?<small>10:42</small></div>
+              <div class="bub ms-in">Hi! Thanks for messaging us. The unit is available. Would you like to schedule a viewing in Lapu-Lapu City?<small>10:45</small></div>
+            </div>
+            <div class="wa-input"><div></div><i style="background:var(--ms)"></i></div>
+          </div></div>
+          <p class="phone-cap"><b>Messenger</b>Facebook page chat, illustrative</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 MOBILE -->
+<section class="sec" id="mobile">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">08</div>
+      <div><span class="eyebrow">Mobile Experience</span><h2>Built for the phone in your buyer's hand</h2>
+        <p class="lede">Most buyers will open the site from a link on Facebook or WhatsApp, on their phone. The mobile layout is designed first, then expanded for larger screens, so browsing and contacting you stays simple on any device.</p></div>
+    </div>
+    <div class="phones" style="background:var(--ink);border-radius:12px;padding:48px 16px">
+      <div>
+        <div class="phone"><div class="screen">
+          <div class="notch"></div>
+          <div class="m-status"></div>
+          <div class="m-nav"><div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>NIHON SHARIO</b><small>Japan Surplus · Cebu</small></div></div><div class="burger"></div></div>
+          <div class="m-hero"><div class="in"><h1>Quality Japanese Surplus Vehicles &amp; Heavy Equipment.</h1><p>Reliable Units. Competitive Prices. Trusted Service.</p><span class="btn btn-gold">Explore Our Inventory</span></div></div>
+          <div class="m-pad"><h3>Product Categories</h3>
+            <div class="m-cats"><div><img src="/nihon-shario-proposal/excavator.jpg" alt=""><span>Heavy Equipment</span></div><div><img src="/nihon-shario-proposal/dumptruck.jpg" alt=""><span>Heavy Trucks</span></div><div><img src="/nihon-shario-proposal/isuzu2.jpg" alt=""><span>Light Trucks</span></div><div><img src="/nihon-shario-proposal/van.jpg" alt=""><span>Commercial</span></div></div>
+          </div>
+          <div class="fab ms"><svg><use href="#i-ms"/></svg></div><div class="fab"><svg><use href="#i-wa"/></svg></div>
+        </div></div>
+        <p class="phone-cap"><b>Home</b>Hero, categories, floating chat buttons</p>
+      </div>
+      <div>
+        <div class="phone"><div class="screen">
+          <div class="notch"></div>
+          <div class="m-status"></div>
+          <div class="m-nav"><div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>NIHON SHARIO</b><small>Japan Surplus · Cebu</small></div></div><div class="burger"></div></div>
+          <div class="m-pad">
+            <div class="m-search"><svg><use href="#i-search"/></svg>Search units…</div>
+            <div class="m-tabs"><span class="on">All</span><span>Heavy Equipment</span><span>Heavy Trucks</span><span>Light</span></div>
+            <div class="m-item"><img src="/nihon-shario-proposal/excavator.jpg" alt=""><div><span class="pill p-av">Available</span><b>Hydraulic Excavator</b>Brand · 20XX<div class="mini"><span style="border:1px solid #111">Details</span><span style="background:var(--wa)" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></span><span style="background:var(--ms);color:#fff" aria-label="Messenger"><svg><use href="#i-ms"/></svg></span></div></div></div>
+            <div class="m-item"><img src="/nihon-shario-proposal/isuzu2.jpg" alt=""><div><span class="pill p-re">Reserved</span><b>Dropside Light Truck</b>Isuzu · Manual<div class="mini"><span style="border:1px solid #111">Details</span><span style="background:var(--wa)" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></span><span style="background:var(--ms);color:#fff" aria-label="Messenger"><svg><use href="#i-ms"/></svg></span></div></div></div>
+            <div class="m-item"><img src="/nihon-shario-proposal/dumptruck.jpg" alt=""><div><span class="pill p-av">Available</span><b>10-Wheeler Dump Truck</b>Brand · Manual<div class="mini"><span style="border:1px solid #111">Details</span><span style="background:var(--wa)" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></span><span style="background:var(--ms);color:#fff" aria-label="Messenger"><svg><use href="#i-ms"/></svg></span></div></div></div>
+          </div>
+          <div class="fab ms"><svg><use href="#i-ms"/></svg></div><div class="fab"><svg><use href="#i-wa"/></svg></div>
+        </div></div>
+        <p class="phone-cap"><b>Inventory</b>Search, category tabs, quick inquiry</p>
+      </div>
+      <div>
+        <div class="phone"><div class="screen">
+          <div class="notch"></div>
+          <div class="m-status"></div>
+          <div class="m-nav"><div class="s-brand"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>NIHON SHARIO</b><small>Japan Surplus · Cebu</small></div></div><div class="burger"></div></div>
+          <div style="height:190px;position:relative"><img src="/nihon-shario-proposal/dumptruck.jpg" alt="" style="width:100%;height:100%;object-fit:cover"><span class="sample">SAMPLE</span><span class="count" style="position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;padding:2px 8px;border-radius:3px">1 / 10</span></div>
+          <div class="m-pad">
+            <span class="pill p-av">Available</span>
+            <h3 style="font-size:17px;margin:6px 0 2px">10-Wheeler Dump Truck</h3>
+            <div style="font-size:11.5px;color:#6c6960">Brand · Model · Heavy Trucks</div>
+            <div class="specs" style="font-size:11px;margin-top:10px"><div><small>Year</small><b>20XX</b></div><div><small>Transmission</small><b>Manual</b></div><div><small>Engine</small><b>Per unit</b></div><div><small>Mileage</small><b>XX,XXX km</b></div></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px"><span class="btn btn-wa" style="justify-content:center;font-size:11.5px;padding:9px 4px"><svg><use href="#i-wa"/></svg>WhatsApp</span><span class="btn btn-ms" style="justify-content:center;font-size:11.5px;padding:9px 4px"><svg><use href="#i-ms"/></svg>Messenger</span></div>
+          </div>
+        </div></div>
+        <p class="phone-cap"><b>Vehicle details</b>Gallery, specs, one-tap inquiry</p>
+      </div>
+    </div>
+    <div class="devices">
+      <span class="device"><svg><use href="#i-desktop"/></svg>Desktop computers</span>
+      <span class="device"><svg><use href="#i-laptop"/></svg>Laptops</span>
+      <span class="device"><svg><use href="#i-tablet"/></svg>Tablets</span>
+      <span class="device"><svg><use href="#i-phone"/></svg>Android smartphones</span>
+      <span class="device"><svg><use href="#i-phone"/></svg>iPhones</span>
+    </div>
+  </div>
+</section>
+
+<!-- 09 SCOPE -->
+<section class="sec" id="scope">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">09</div>
+      <div><span class="eyebrow">Project Scope &amp; Deliverables</span><h2>What you receive</h2>
+        <p class="lede">Items marked Option 2 come with the Premium package. Everything else is included in both options.</p></div>
+    </div>
+    <div class="deliv">
+      <div><svg><use href="#i-check"/></svg>Custom-designed corporate website</div>
+      <div><svg><use href="#i-check"/></svg>Professional homepage</div>
+      <div><svg><use href="#i-check"/></svg>Company profile and About Us page</div>
+      <div><svg><use href="#i-check"/></svg>Online vehicle inventory marketplace</div>
+      <div><svg><use href="#i-check"/></svg>Individual vehicle details pages</div>
+      <div><svg><use href="#i-check"/></svg><span>Inventory search and filtering<span class="opt2">Option 2</span></span></div>
+      <div><svg><use href="#i-check"/></svg><span>Admin inventory management interface<span class="opt2">Option 2</span></span></div>
+      <div><svg><use href="#i-check"/></svg>WhatsApp &amp; Messenger integration</div>
+      <div><svg><use href="#i-check"/></svg>Contact inquiry form</div>
+      <div><svg><use href="#i-check"/></svg>Mobile-responsive design</div>
+      <div><svg><use href="#i-check"/></svg>Basic search engine optimization</div>
+      <div><svg><use href="#i-check"/></svg>Website launch and deployment</div>
+      <div><svg><use href="#i-check"/></svg><span>Staff orientation and training<span class="opt2">Option 2</span></span></div>
+    </div>
+    <div class="scope-note">
+      <div class="tile"><span class="k">Basic SEO includes</span><ul class="ticks" style="margin-top:4px"><li>Page titles and descriptions for every page and unit</li><li>Clean, readable web addresses for each vehicle</li><li>Google Search Console and Google Maps listing link-up</li><li>Previews that look right when links are shared on Facebook and WhatsApp</li></ul></div>
+      <div class="tile"><span class="k">Orientation includes · Option 2</span><ul class="ticks" style="margin-top:4px"><li>A hands-on session with your staff on the admin dashboard</li><li>Adding a unit, uploading photos and changing status</li><li>Reading website inquiries</li><li>A short written guide to keep at the office</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">10</div>
+      <div><span class="eyebrow">Proposed Development Timeline</span><h2>Live in two to three weeks</h2>
+        <p class="lede">Option 1 takes an estimated 10–14 days and Option 2 an estimated 14–21 days from kickoff. The schedule depends on receiving photos, unit details and approvals on time.</p></div>
+    </div>
+    <div class="gantt g6">
+      <div class="gantt-in">
+        <div class="g-row g-head"><div>Option 2 schedule</div><div>Days 1–3</div><div>Days 4–7</div><div>Days 8–10</div><div>Days 11–14</div><div>Days 15–18</div><div>Days 19–21</div></div>
+        <div class="g-row"><div class="g-label"><b>1 · Discovery &amp; content</b><span>Kickoff, requirements, gather photos</span></div><div style="grid-column:2 / span 1"><div class="g-bar" style="background:var(--ink);color:var(--gold)">Days 1–3</div></div></div>
+        <div class="g-row"><div class="g-label"><b>2 · Design</b><span>Mockups, review, revisions</span></div><div style="grid-column:3 / span 1"><div class="g-bar" style="background:var(--gold);color:var(--ink)">Days 4–7</div></div></div>
+        <div class="g-row"><div class="g-label"><b>3 · Development</b><span>Pages, inventory, admin, chat buttons</span></div><div style="grid-column:4 / span 2"><div class="g-bar" style="background:var(--emerald);color:#fff">Days 8–14</div></div></div>
+        <div class="g-row"><div class="g-label"><b>4 · Content &amp; testing</b><span>Upload units, test on devices</span></div><div style="grid-column:6 / span 1"><div class="g-bar" style="background:#5b5850;color:#fff">Days 15–18</div></div></div>
+        <div class="g-row"><div class="g-label"><b>5 · Launch &amp; orientation</b><span>Go live, staff training</span></div><div style="grid-column:7 / span 1"><div class="g-bar" style="background:var(--ink);color:var(--gold)">Days 19–21</div></div></div>
+      </div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:24px">
+      <table class="price-table cmp tl-table">
+        <thead><tr><th>Phase</th><th>What happens</th><th>Option 1 · Static</th><th class="rec-col">Option 2 · Premium</th></tr></thead>
+        <tbody>
+          <tr><td><b>1 · Discovery &amp; content</b></td><td>Confirm goals, collect logo files, photos and unit details, agree on the domain</td><td>Days 1–2</td><td class="rec-col">Days 1–3</td></tr>
+          <tr><td><b>2 · Design</b></td><td>Present desktop and mobile designs, refine with your feedback</td><td>Days 3–4</td><td class="rec-col">Days 4–7</td></tr>
+          <tr><td><b>3 · Development</b></td><td>Build the pages and chat buttons; for Option 2 also the admin dashboard, search and filters</td><td>Days 5–9</td><td class="rec-col">Days 8–14</td></tr>
+          <tr><td><b>4 · Content &amp; testing</b></td><td>Load the first units, test forms, buttons and filters on phones and computers</td><td>Days 10–12</td><td class="rec-col">Days 15–18</td></tr>
+          <tr><td><b>5 · Launch</b></td><td>Publish on your domain and connect Google; Option 2 includes staff orientation</td><td>Days 13–14</td><td class="rec-col">Days 19–21</td></tr>
+          <tr class="key"><td>Estimated total</td><td></td><td>10–14 days</td><td class="rec-col">14–21 days</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 11 INVESTMENT -->
+<section class="sec" id="investment">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">11</div>
+      <div><span class="eyebrow">Investment &amp; Pricing</span><h2>Two options to choose from</h2>
+        <p class="lede">Both options give Nihon Shario Trader Corporation a professional website with WhatsApp and Messenger inquiries. The difference is who updates the inventory: the developer, or your own staff.</p></div>
+    </div>
+
+    <div class="options">
+      <div class="opt">
+        <div class="opt-top"><span class="opt-label">Option 1 · Static Website</span><span class="badge">Budget-friendly</span></div>
+        <h3>Professional Corporate Website</h3>
+        <div class="opt-price">₱20,000</div>
+        <div class="opt-meta">Estimated timeline: 10–14 days</div>
+        <div class="opt-sub">Includes</div>
+        <ul class="ticks">
+          <li>Custom homepage design</li>
+          <li>About Us page</li>
+          <li>Vehicle inventory showcase</li>
+          <li>Vehicle details pages</li>
+          <li>Contact page</li>
+          <li>WhatsApp and Messenger integration</li>
+          <li>Contact inquiry form</li>
+          <li>Mobile-responsive design</li>
+          <li>Basic SEO</li>
+          <li>Website launch and deployment</li>
+        </ul>
+        <div class="opt-note"><p>Inventory updates and content changes are handled by the website developer. No self-service admin dashboard.</p></div>
+      </div>
+
+      <div class="opt rec">
+        <div class="opt-top"><span class="opt-label">Option 2 · Premium Corporate Website &amp; Vehicle Marketplace</span><span class="badge">Recommended</span></div>
+        <h3>Corporate Website with Admin Dashboard</h3>
+        <div class="opt-price">₱35,000</div>
+        <div class="opt-meta">Estimated timeline: 14–21 days</div>
+        <div class="opt-sub">Everything in Static, plus</div>
+        <ul class="ticks">
+          <li>Fully functional admin dashboard</li>
+          <li>Add, edit and delete vehicle listings</li>
+          <li>Upload multiple vehicle photos</li>
+          <li>Update prices and specifications</li>
+          <li>Manage Available, Reserved and Sold status</li>
+          <li>Inventory search and filtering</li>
+          <li>Manage inventory categories</li>
+          <li>View customer inquiries</li>
+          <li>Independent inventory management</li>
+          <li>Staff orientation and training</li>
+        </ul>
+        <div class="opt-note"><p>The company can manage its own vehicle inventory without requesting developer assistance for every listing update.</p></div>
+      </div>
+    </div>
+
+    <h3 style="font-size:20px;margin-top:56px;margin-bottom:16px">Side-by-side comparison</h3>
+    <div class="tbl-wrap">
+      <table class="price-table cmp">
+        <thead><tr><th>Feature</th><th>Option 1 · Static</th><th class="rec-col">Option 2 · Premium</th></tr></thead>
+        <tbody>
+          <tr class="key"><td>Project price</td><td>₱20,000</td><td class="rec-col">₱35,000</td></tr>
+          <tr class="key"><td>Estimated timeline</td><td>10–14 days</td><td class="rec-col">14–21 days</td></tr>
+          <tr class="grp"><td colspan="3">Website</td></tr>
+          <tr><td>Custom homepage, About Us and Contact pages</td><td class="yes">✓</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Vehicle inventory showcase and details pages</td><td class="yes">✓</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>WhatsApp and Messenger integration</td><td class="yes">✓</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Contact inquiry form</td><td class="yes">✓</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Mobile-responsive design and basic SEO</td><td class="yes">✓</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Website launch and deployment</td><td class="yes">✓</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Inventory search and filtering</td><td class="no">—</td><td class="rec-col yes">✓</td></tr>
+          <tr class="grp"><td colspan="3">Inventory management</td></tr>
+          <tr><td>Admin dashboard</td><td class="no">—</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Add, edit and delete listings; upload multiple photos</td><td class="no">—</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Update prices, specifications and Available / Reserved / Sold status</td><td class="no">—</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Manage categories and view customer inquiries</td><td class="no">—</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Staff orientation and training</td><td class="no">—</td><td class="rec-col yes">✓</td></tr>
+          <tr><td>Who updates the inventory</td><td>Website developer</td><td class="rec-col"><b>Your own staff</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:20px;margin-top:56px;margin-bottom:16px">Optional add-ons and recurring costs</h3>
+    <div class="tbl-wrap">
+      <table class="price-table">
+        <thead><tr><th>Item</th><th>Investment (PHP)</th></tr></thead>
+        <tbody>
+          <tr class="grp"><td colspan="2">Optional add-ons (either option)</td></tr>
+          <tr><td>Initial inventory upload<small>We enter your first batch of units from the photos and details you supply.</small></td><td><span class="ph">₱ [ Amount ]</span></td></tr>
+          <tr><td>Unit photography session<small>Professional photos of current units at your Lapu-Lapu City yard.</small></td><td><span class="ph">₱ [ Amount ]</span></td></tr>
+          <tr><td>Website care plan (monthly)<small>Updates, backups, security monitoring and minor content edits.</small></td><td><span class="ph">₱ [ Amount ] / mo</span></td></tr>
+          <tr><td>Business email on your domain<small>Professional addresses such as sales@ and info@ on your website domain.</small></td><td><span class="ph">₱ [ Amount ]</span></td></tr>
+          <tr><td>Website launch social kit<small>Facebook cover and announcement graphics introducing the new website.</small></td><td><span class="ph">₱ [ Amount ]</span></td></tr>
+          <tr class="grp"><td colspan="2">Recurring third-party costs (annual)</td></tr>
+          <tr><td>Domain name registration<small>Registered in the company's name.</small></td><td><span class="ph">₱ [ Amount ] / yr</span></td></tr>
+          <tr><td>Website hosting, database and photo storage</td><td><span class="ph">₱ [ Amount ] / yr</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice"><svg><use href="#i-info"/></svg>Project prices cover the option selected. Add-ons and recurring costs are separate. VAT treatment: <span class="ph">[ VAT inclusive / exclusive ]</span>.</p>
+  </div>
+</section>
+
+<!-- 12 TERMS -->
+<section class="sec" id="terms">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">12</div>
+      <div><span class="eyebrow">Project Terms &amp; Conditions</span><h2>Clear terms for a smooth project</h2>
+        <p class="lede">Bracketed values are suggestions for the provider to confirm or adjust.</p></div>
+    </div>
+    <div class="terms">
+      <div class="tile"><span class="k">Payment terms</span><h3>Milestone payments</h3><ul><li><span class="ph">[50]%</span> down payment upon signing, to begin work</li><li><span class="ph">[30]%</span> upon approval of the website design</li><li><span class="ph">[20]%</span> balance upon launch, before handover of admin access</li><li>Accepted methods: <span class="ph">[ bank transfer / GCash / check ]</span></li></ul></div>
+      <div class="tile"><span class="k">Revisions</span><h3>Included changes</h3><ul><li><span class="ph">[2]</span> rounds of revisions on the design mockups</li><li><span class="ph">[1]</span> round of revisions on the built website before launch</li><li>Changes outside the agreed scope are quoted separately before work starts</li></ul></div>
+      <div class="tile"><span class="k">Content &amp; images</span><h3>Client responsibilities</h3><ul><li>The company provides unit photos, specifications, prices and company information</li><li>The company reviews and approves all text before launch</li><li>The company confirms it has the right to use all supplied images</li><li>Delays in content may shift the timeline accordingly</li></ul></div>
+      <div class="tile"><span class="k">Hosting &amp; domain</span><h3>You own your assets</h3><ul><li>Domain registered in Nihon Shario Trader Corporation's name</li><li>The company owns its domain, content and inventory data</li><li>Hosting and domain renewals are billed annually at the rates in Section 11</li><li>Full ownership of the website design passes on final payment</li></ul></div>
+      <div class="tile"><span class="k">Maintenance &amp; support</span><h3>After launch</h3><ul><li><span class="ph">[30]</span> days of free support for bug fixes after launch</li><li>Then: optional monthly care plan, or per-request rates of <span class="ph">₱ [ Amount ] / hr</span></li>
+        <li>Option 1: inventory updates and content changes are done by the developer at <span class="ph">₱ [ Amount ] per update</span>, or under a care plan</li><li>Response time for urgent issues: <span class="ph">[ within 1 business day ]</span></li></ul></div>
+      <div class="tile"><span class="k">General</span><h3>Validity &amp; confidentiality</h3><ul><li>This proposal is valid for <span class="ph">[30]</span> days from the date on the cover</li><li>Both parties keep business information shared during the project confidential</li><li>A formal service agreement will be signed at approval</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 WHY -->
+<section class="sec band-dark" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">13</div>
+      <div><span class="eyebrow">Why Invest in a Professional Website?</span><h2>A showroom that never closes</h2>
+        <p class="lede">Your Facebook page lists the business as “Always open”. A website makes that true for your whole inventory.</p></div>
+    </div>
+    <div class="why">
+      <div><span class="big">24/7</span><h3>Open at all hours</h3><p>Buyers can browse every unit at night, on weekends and on holidays, then message you on WhatsApp or Messenger when they are ready.</p></div>
+      <div><span class="big">1 link</span><h3>The whole stock in one link</h3><p>Send a single address instead of forwarding batches of photos. Put it on business cards, tarpaulins and Facebook.</p></div>
+      <div><span class="big">Qualified</span><h3>Better-prepared buyers</h3><p>Customers see photos, specs, price and status before they write, so your team spends time on serious buyers.</p></div>
+      <div><span class="big">Owned</span><h3>An asset you control</h3><p>Social platforms change their reach and rules. Your website, domain and inventory records belong to the company.</p></div>
+      <div><span class="big">Trust</span><h3>Credibility with businesses</h3><p>Contractors and fleet buyers often check a supplier online before calling. A professional site answers that check.</p></div>
+      <div><span class="big">Search</span><h3>Found on Google</h3><p>Unit pages can appear when people search for Japan surplus trucks and equipment in Cebu.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 APPROVAL -->
+<section class="sec" id="approval">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">14</div>
+      <div><span class="eyebrow">Next Steps &amp; Approval</span><h2>Getting started</h2></div>
+    </div>
+    <ol class="next-steps">
+      <li><b>Review</b><span>Management reviews this proposal and sends any questions.</span></li>
+      <li><b>Choose an option</b><span>Option 1 Static (₱20,000) or Option 2 Premium (₱35,000), plus any add-ons.</span></li>
+      <li><b>Approve</b><span>Sign below and settle the down payment.</span></li>
+      <li><b>Kickoff</b><span>Meet to gather photos, unit details and domain choice.</span></li>
+      <li><b>First designs</b><span>See your homepage and inventory designs in Phase 2.</span></li>
+    </ol>
+
+    <div class="sign">
+      <div class="tile">
+        <h3>Accepted by the client</h3>
+        <div class="org">Nihon Shario Trader Corporation</div>
+        <div class="choice"><span><i></i>Option 1 · Static · ₱20,000</span><span><i></i>Option 2 · Premium · ₱35,000</span></div>
+        <div class="sig-line"></div><div class="sig-lbl"><span>Authorized signature over printed name</span></div>
+        <div class="sig-line" style="height:34px"></div><div class="sig-lbl"><span>Position</span><span>Date</span></div>
+      </div>
+      <div class="tile">
+        <h3>Submitted by</h3>
+        <div class="org">AutoToolKitPH</div>
+        <div class="sig-line"></div><div class="sig-lbl"><span>Authorized signature</span></div>
+        <div class="sig-name">Roberto O. Del Rosario Jr.</div>
+        <div class="sig-lbl" style="margin-top:2px"><span>Founder | AutoToolKitPH</span><span>November 28, 2026</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="fl"><img src="/nihon-shario-proposal/logo.png" alt=""><div><b>Prepared for Nihon Shario Trader Corporation</b>Japan Surplus Specialist · Lapu-Lapu City, Cebu 6015</div></div>
+    <div><b>AutoToolKitPH</b>Roberto O. Del Rosario Jr. · Founder</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var mocks=[].slice.call(document.querySelectorAll('.mock[data-w]'));
+  function fit(){
+    mocks.forEach(function(m){
+      var c=m.firstElementChild, w=+m.dataset.w;
+      m.classList.add('fit');
+      var s=Math.min(1,m.clientWidth/w);
+      c.style.transform='scale('+s+')';
+      m.style.height=Math.ceil(c.offsetHeight*s)+'px';
+    });
+  }
+  fit();
+  window.addEventListener('load',fit);
+  if('ResizeObserver' in window){ new ResizeObserver(fit).observe(document.body); }
+  else window.addEventListener('resize',fit);
+})();
+</script>
+</body>
+</html>
